@@ -1,7 +1,7 @@
 ![](https://github.com/dborozdin/cvgenre/blob/main/app_demo.png)
 Проект-демонстратор технологий компьютерного зрения определения музыкального жанра на основе обложки альбома.
 Создан как один из результатов работы над задачей, поставленной в мастерской Яндекс.
-Jupiter notebook с обучением и анализом моделей и метрик можно посмотреть [тут](https://colab.research.google.com/drive/19DXovCzKUieiGdQW2aditLncUVrhD39f?usp=sharing)
+Jupiter notebook с обучением и анализом моделей и метрик можно посмотреть [тут](https://colab.research.google.com/drive/19DXovCzKUieiGdQW2aditLncUVrhD39f?usp=sharing).
 Используется библиотека FAISS и эмбеддинги на основе датасета с фото обложек для 10 жанров музыки. 
 Планируется улучшить качество за счет применения нейронных сетей.
 Приложение развернуто в облачном сервисе [streamlit](https://cvgenre.streamlit.app/)
